@@ -1,5 +1,5 @@
 #!/bin/bash
-# fedora-intel-sycl-env.sh
+# intel-sycl-env.sh
 # Master Setup Script: Generates a standardized Intel Arc / XPU Docker environment.
 #
 # Layout generated under AI_DIR (default: $HOME/dev/intel-envs):
@@ -8,8 +8,8 @@
 #   AI_DIR/scripts/Dockerfiles/<env>/              build definitions, one folder per image
 #
 # Usage:
-#   ./fedora-intel-sycl-env.sh                                  # generate into ~/dev/intel-envs
-#   AI_DIR="$PWD/output" ./fedora-intel-sycl-env.sh             # generate into a local sandbox
+#   ./intel-sycl-env.sh                                  # generate into ~/dev/intel-envs
+#   AI_DIR="$PWD/output" ./intel-sycl-env.sh             # generate into a local sandbox
 
 set -euo pipefail
 
@@ -23,7 +23,7 @@ DOCKERFILES_DIR="$SCRIPTS_DIR/Dockerfiles"
 # Verified 2026-12 against Docker Hub / GitHub / npm.
 IMAGE_PYTORCH="intel/pytorch:xpu-2.15.0-ubuntu24.04"
 IMAGE_ONEAPI="intel/oneapi-toolkit:2026.2.1-devel-ubuntu24.04"
-IMAGE_OVMS="openvino/model_server:2026.5.0-gpu"
+IMAGE_OVMS="openvino/model_server:2026.5.1-gpu"
 IMAGE_PYTHON="python:3.12-slim"
 IMAGE_UBUNTU="ubuntu:24.04"
 NODE_MAJOR="24"
